@@ -5,12 +5,12 @@
   <rect x="0.5" y="0.5" width="759" height="264" rx="13.5" stroke="#30363d"/>
 
   <text x="24" y="38" fill="#f0f6fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Contribution Map</text>
-  <text x="24" y="61" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Dec 21, 2025 - Dec 20, 2026</text>
+  <text x="24" y="61" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Dec 21, 2025 - Dec 21, 2026</text>
 
-  <text x="320" y="34" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">2,581</text>
+  <text x="320" y="34" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">2,488</text>
   <text x="320" y="55" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11">contributions</text>
 
-  <text x="450" y="34" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">255</text>
+  <text x="450" y="34" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">256</text>
   <text x="450" y="55" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11">active days</text>
 
   <text x="560" y="34" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">0</text>
@@ -32,26 +32,26 @@
 <text x="609" y="105" fill="#8b949e" font-size="10">Nov</text>
 <text x="661" y="105" fill="#8b949e" font-size="10">Dec</text>
   <rect x="24" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-21: 0 contributions</title></rect>
-<rect x="24" y="129" width="10" height="10" rx="2" fill="#006d32"><title>2025-12-22: 65 contributions</title></rect>
-<rect x="24" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2025-12-23: 45 contributions</title></rect>
+<rect x="24" y="129" width="10" height="10" rx="2" fill="#39d353"><title>2025-12-22: 65 contributions</title></rect>
+<rect x="24" y="142" width="10" height="10" rx="2" fill="#26a641"><title>2025-12-23: 45 contributions</title></rect>
 <rect x="24" y="155" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-24: 0 contributions</title></rect>
 <rect x="24" y="168" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-25: 0 contributions</title></rect>
 <rect x="24" y="181" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-26: 0 contributions</title></rect>
 <rect x="24" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-27: 0 contributions</title></rect>
 <rect x="37" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-28: 0 contributions</title></rect>
-<rect x="37" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2025-12-29: 30 contributions</title></rect>
+<rect x="37" y="129" width="10" height="10" rx="2" fill="#006d32"><title>2025-12-29: 30 contributions</title></rect>
 <rect x="37" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2025-12-30: 17 contributions</title></rect>
 <rect x="37" y="155" width="10" height="10" rx="2" fill="#161b22"><title>2025-12-31: 0 contributions</title></rect>
 <rect x="37" y="168" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-01: 0 contributions</title></rect>
 <rect x="37" y="181" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-02: 0 contributions</title></rect>
-<rect x="37" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-03: 46 contributions</title></rect>
-<rect x="50" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-04: 34 contributions</title></rect>
+<rect x="37" y="194" width="10" height="10" rx="2" fill="#26a641"><title>2026-01-03: 46 contributions</title></rect>
+<rect x="50" y="116" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-04: 34 contributions</title></rect>
 <rect x="50" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-05: 11 contributions</title></rect>
 <rect x="50" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-06: 19 contributions</title></rect>
-<rect x="50" y="155" width="10" height="10" rx="2" fill="#26a641"><title>2026-01-07: 113 contributions</title></rect>
+<rect x="50" y="155" width="10" height="10" rx="2" fill="#39d353"><title>2026-01-07: 113 contributions</title></rect>
 <rect x="50" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-08: 3 contributions</title></rect>
-<rect x="50" y="181" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-09: 70 contributions</title></rect>
-<rect x="50" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-10: 27 contributions</title></rect>
+<rect x="50" y="181" width="10" height="10" rx="2" fill="#39d353"><title>2026-01-09: 70 contributions</title></rect>
+<rect x="50" y="194" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-10: 27 contributions</title></rect>
 <rect x="63" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-11: 0 contributions</title></rect>
 <rect x="63" y="129" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-12: 0 contributions</title></rect>
 <rect x="63" y="142" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-13: 0 contributions</title></rect>
@@ -61,17 +61,17 @@
 <rect x="63" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-17: 0 contributions</title></rect>
 <rect x="76" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-18: 12 contributions</title></rect>
 <rect x="76" y="129" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-19: 0 contributions</title></rect>
-<rect x="76" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-20: 49 contributions</title></rect>
+<rect x="76" y="142" width="10" height="10" rx="2" fill="#26a641"><title>2026-01-20: 49 contributions</title></rect>
 <rect x="76" y="155" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-21: 0 contributions</title></rect>
 <rect x="76" y="168" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-22: 0 contributions</title></rect>
 <rect x="76" y="181" width="10" height="10" rx="2" fill="#161b22"><title>2026-01-23: 0 contributions</title></rect>
-<rect x="76" y="194" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-24: 58 contributions</title></rect>
-<rect x="89" y="116" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-25: 87 contributions</title></rect>
+<rect x="76" y="194" width="10" height="10" rx="2" fill="#26a641"><title>2026-01-24: 58 contributions</title></rect>
+<rect x="89" y="116" width="10" height="10" rx="2" fill="#39d353"><title>2026-01-25: 87 contributions</title></rect>
 <rect x="89" y="129" width="10" height="10" rx="2" fill="#39d353"><title>2026-01-26: 199 contributions</title></rect>
-<rect x="89" y="142" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-27: 63 contributions</title></rect>
-<rect x="89" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-28: 42 contributions</title></rect>
-<rect x="89" y="168" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-29: 75 contributions</title></rect>
-<rect x="89" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-30: 49 contributions</title></rect>
+<rect x="89" y="142" width="10" height="10" rx="2" fill="#26a641"><title>2026-01-27: 63 contributions</title></rect>
+<rect x="89" y="155" width="10" height="10" rx="2" fill="#006d32"><title>2026-01-28: 42 contributions</title></rect>
+<rect x="89" y="168" width="10" height="10" rx="2" fill="#39d353"><title>2026-01-29: 75 contributions</title></rect>
+<rect x="89" y="181" width="10" height="10" rx="2" fill="#26a641"><title>2026-01-30: 49 contributions</title></rect>
 <rect x="89" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-01-31: 12 contributions</title></rect>
 <rect x="102" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-01: 15 contributions</title></rect>
 <rect x="102" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-02: 10 contributions</title></rect>
@@ -83,7 +83,7 @@
 <rect x="115" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2026-02-08: 0 contributions</title></rect>
 <rect x="115" y="129" width="10" height="10" rx="2" fill="#161b22"><title>2026-02-09: 0 contributions</title></rect>
 <rect x="115" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-10: 5 contributions</title></rect>
-<rect x="115" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-11: 42 contributions</title></rect>
+<rect x="115" y="155" width="10" height="10" rx="2" fill="#006d32"><title>2026-02-11: 42 contributions</title></rect>
 <rect x="115" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-12: 15 contributions</title></rect>
 <rect x="115" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-13: 19 contributions</title></rect>
 <rect x="115" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2026-02-14: 0 contributions</title></rect>
@@ -102,8 +102,8 @@
 <rect x="141" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-02-27: 3 contributions</title></rect>
 <rect x="141" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2026-02-28: 0 contributions</title></rect>
 <rect x="154" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-03-01: 9 contributions</title></rect>
-<rect x="154" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2026-03-02: 22 contributions</title></rect>
-<rect x="154" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-03-03: 25 contributions</title></rect>
+<rect x="154" y="129" width="10" height="10" rx="2" fill="#006d32"><title>2026-03-02: 22 contributions</title></rect>
+<rect x="154" y="142" width="10" height="10" rx="2" fill="#006d32"><title>2026-03-03: 25 contributions</title></rect>
 <rect x="154" y="155" width="10" height="10" rx="2" fill="#161b22"><title>2026-03-04: 0 contributions</title></rect>
 <rect x="154" y="168" width="10" height="10" rx="2" fill="#161b22"><title>2026-03-05: 0 contributions</title></rect>
 <rect x="154" y="181" width="10" height="10" rx="2" fill="#161b22"><title>2026-03-06: 0 contributions</title></rect>
@@ -150,9 +150,9 @@
 <rect x="232" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-16: 12 contributions</title></rect>
 <rect x="232" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-17: 3 contributions</title></rect>
 <rect x="232" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2026-04-18: 0 contributions</title></rect>
-<rect x="245" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-19: 27 contributions</title></rect>
+<rect x="245" y="116" width="10" height="10" rx="2" fill="#006d32"><title>2026-04-19: 27 contributions</title></rect>
 <rect x="245" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-20: 3 contributions</title></rect>
-<rect x="245" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-21: 26 contributions</title></rect>
+<rect x="245" y="142" width="10" height="10" rx="2" fill="#006d32"><title>2026-04-21: 26 contributions</title></rect>
 <rect x="245" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-22: 6 contributions</title></rect>
 <rect x="245" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-04-23: 13 contributions</title></rect>
 <rect x="245" y="181" width="10" height="10" rx="2" fill="#161b22"><title>2026-04-24: 0 contributions</title></rect>
@@ -176,13 +176,13 @@
 <rect x="284" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-12: 1 contributions</title></rect>
 <rect x="284" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-13: 16 contributions</title></rect>
 <rect x="284" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-14: 3 contributions</title></rect>
-<rect x="284" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-15: 38 contributions</title></rect>
+<rect x="284" y="181" width="10" height="10" rx="2" fill="#006d32"><title>2026-05-15: 38 contributions</title></rect>
 <rect x="284" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-16: 8 contributions</title></rect>
-<rect x="297" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-17: 27 contributions</title></rect>
+<rect x="297" y="116" width="10" height="10" rx="2" fill="#006d32"><title>2026-05-17: 27 contributions</title></rect>
 <rect x="297" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-18: 3 contributions</title></rect>
 <rect x="297" y="142" width="10" height="10" rx="2" fill="#161b22"><title>2026-05-19: 0 contributions</title></rect>
 <rect x="297" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-20: 3 contributions</title></rect>
-<rect x="297" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-21: 40 contributions</title></rect>
+<rect x="297" y="168" width="10" height="10" rx="2" fill="#006d32"><title>2026-05-21: 40 contributions</title></rect>
 <rect x="297" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-22: 4 contributions</title></rect>
 <rect x="297" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2026-05-23: 0 contributions</title></rect>
 <rect x="310" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-05-24: 3 contributions</title></rect>
@@ -205,7 +205,7 @@
 <rect x="336" y="155" width="10" height="10" rx="2" fill="#161b22"><title>2026-06-10: 0 contributions</title></rect>
 <rect x="336" y="168" width="10" height="10" rx="2" fill="#161b22"><title>2026-06-11: 0 contributions</title></rect>
 <rect x="336" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-06-12: 9 contributions</title></rect>
-<rect x="336" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-06-13: 40 contributions</title></rect>
+<rect x="336" y="194" width="10" height="10" rx="2" fill="#006d32"><title>2026-06-13: 40 contributions</title></rect>
 <rect x="349" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2026-06-14: 0 contributions</title></rect>
 <rect x="349" y="129" width="10" height="10" rx="2" fill="#161b22"><title>2026-06-15: 0 contributions</title></rect>
 <rect x="349" y="142" width="10" height="10" rx="2" fill="#161b22"><title>2026-06-16: 0 contributions</title></rect>
@@ -239,7 +239,7 @@
 <rect x="401" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-07-14: 2 contributions</title></rect>
 <rect x="401" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-07-15: 1 contributions</title></rect>
 <rect x="401" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-07-16: 15 contributions</title></rect>
-<rect x="401" y="181" width="10" height="10" rx="2" fill="#006d32"><title>2026-07-17: 85 contributions</title></rect>
+<rect x="401" y="181" width="10" height="10" rx="2" fill="#39d353"><title>2026-07-17: 85 contributions</title></rect>
 <rect x="401" y="194" width="10" height="10" rx="2" fill="#161b22"><title>2026-07-18: 0 contributions</title></rect>
 <rect x="414" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2026-07-19: 0 contributions</title></rect>
 <rect x="414" y="129" width="10" height="10" rx="2" fill="#161b22"><title>2026-07-20: 0 contributions</title></rect>
@@ -340,7 +340,7 @@
 <rect x="583" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-23: 1 contributions</title></rect>
 <rect x="583" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-24: 1 contributions</title></rect>
 <rect x="596" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-25: 7 contributions</title></rect>
-<rect x="596" y="129" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-26: 22 contributions</title></rect>
+<rect x="596" y="129" width="10" height="10" rx="2" fill="#006d32"><title>2026-10-26: 22 contributions</title></rect>
 <rect x="596" y="142" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-27: 1 contributions</title></rect>
 <rect x="596" y="155" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-28: 1 contributions</title></rect>
 <rect x="596" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-10-29: 1 contributions</title></rect>
@@ -395,7 +395,8 @@
 <rect x="687" y="168" width="10" height="10" rx="2" fill="#0e4429"><title>2026-12-17: 1 contributions</title></rect>
 <rect x="687" y="181" width="10" height="10" rx="2" fill="#0e4429"><title>2026-12-18: 1 contributions</title></rect>
 <rect x="687" y="194" width="10" height="10" rx="2" fill="#0e4429"><title>2026-12-19: 1 contributions</title></rect>
-<rect x="700" y="116" width="10" height="10" rx="2" fill="#161b22"><title>2026-12-20: 0 contributions</title></rect>
+<rect x="700" y="116" width="10" height="10" rx="2" fill="#0e4429"><title>2026-12-20: 1 contributions</title></rect>
+<rect x="700" y="129" width="10" height="10" rx="2" fill="#161b22"><title>2026-12-21: 0 contributions</title></rect>
 
   <text x="24" y="236" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11">Longest streak: Aug 27, 2026 - Dec 9, 2026</text>
   <text x="605" y="236" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10">Less</text>
